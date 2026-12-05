@@ -112,6 +112,7 @@ label.chk{display:flex;align-items:center;font-size:.9rem;color:var(--text)}
     <form id="authForm">
       <div id="nameRow" hidden><label for="dname">Display name</label><input id="dname" maxlength="40" autocomplete="nickname"></div>
       <div><label for="email">Email</label><input id="email" type="email" required autocomplete="email"></div>
+      <p class="muted" style="margin:-6px 0 0">Your email is shared with Supabase, the service that runs this site's accounts, and can be seen by Supabase according to its terms of service and privacy policy.</p>
       <div><label for="pw">Password (at least 8 characters)</label><input id="pw" type="password" minlength="8" required autocomplete="current-password"></div>
       <div id="pubRow" hidden><p class="muted" style="margin:0 0 8px">Your display name is public. Anyone who visits the site, even without logging in, can see it in the list of participants people can donate for. Your photo, bio and rides are only visible to people who log in.</p><label class="chk"><input type="checkbox" id="pubAck"> I understand my display name will be public</label></div>
       <button class="btn" id="authBtn" type="submit">Log in</button>
